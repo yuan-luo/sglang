@@ -1,0 +1,134 @@
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_d760b2996987f3::t_cff7725d37331a 1-181
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  s_d760b2996987f3::t_dcc91ac763224f 308-316
+python/sglang/kernels/ops/activation/silu_and_mul_block_quant.py
+  s_d760b2996987f3::t_a1fbd51b9f40e4 19,28-68,207-230
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=512,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_d760b2996987f3::t_cff7725d37331a 1-138
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d760b2996987f3::t_571d8981803300 9,50,111-117
+python/sglang/kernels/ops/communication/__init__.py
+  s_d760b2996987f3::t_4094e907c59a7b 122-137
+python/sglang/srt/environ.py
+  s_d760b2996987f3::t_6453145d80abd6 1810-1823
+  s_d760b2996987f3::t_92947b8c6cf6e0 1824
+python/sglang/kernels/ops/communication/ling_query_head.py
+  s_d760b2996987f3::t_e3198133e76dcb 1-211,213-283,304-403
+  s_d760b2996987f3::t_90128d6e278945 212,284-303
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d760b2996987f3::t_0fdd18e3b4a8d7 15,21,68,108,132,1009,1168-1181,1183,1185-1194,1710-1712,1715-1717,1721-1734,1736-1737,1746,1759,1762-1763
+  s_d760b2996987f3::t_f0f502e4e4ab7d 2354
+  s_d760b2996987f3::t_90128d6e278945 20,83,122,1768-1770,2138-2140,2310-2312,2364-2374,2382-2384,2392-2395,2470-2471
+  s_d760b2996987f3::t_4da3004b4ff683 1182,1718-1720,1735,1757,1760-1761,1764-1767,1771-1772
+  s_d760b2996987f3::t_593b0a815a48a7 134,2091-2092,2095-2104,2134-2137,2151-2156,2313-2353,2355-2363,2375-2381,2385-2391,2396,2422-2431,2469
+  s_d760b2996987f3::t_2cbc048149bf56 1758
+benchmark/bailing_vl/ling_flash_h20_3e.sh
+  s_d760b2996987f3::t_f7301c8ba31f7a 1-107
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=513,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128].json"
+  s_d760b2996987f3::t_cff7725d37331a 1-175
+python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe_triton_config.py
+  s_d760b2996987f3::t_d906d4569d4887 13,329-340,394-409,441-444
+  s_d760b2996987f3::t_f54f33a390f96c 96-98
+python/sglang/srt/models/ling_v3_dspark.py
+  s_d760b2996987f3::t_87f87710bb6c2d 74,167-175
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_d760b2996987f3::t_8f98b76e16b87e 178,182,184
+  s_d760b2996987f3::t_3a5438bd536ecf 37-38,136
+  s_d760b2996987f3::t_90128d6e278945 10-12,42-44,57-67,84-86,88-95,106-108,114-118,126-128,133,142,145-156,159-168,179-181
+  s_d760b2996987f3::t_7e8e145ec1df6e 103-105
+  s_d760b2996987f3::t_d6e0904939898a 1-9,13-30,32-33,35-36,39-41,45-56,68-83,87,96-102,109-113,119-125,129-132,134-135,137-141,143-144,157-158,169-177,183,185
+  s_d760b2996987f3::t_4d477e4944535a 31,34
+python/sglang/kernels/ops/gemm/router_gate_matvec.py
+  s_d760b2996987f3::t_c748bc3435afd8 87-94,128
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_d760b2996987f3::t_67c93fae3f05ff 2116-2119,2164-2177,2179-2198,2332,2380
+  s_d760b2996987f3::t_3f4efbc2e091e9 2050,2091-2099,2178
+  s_d760b2996987f3::t_90128d6e278945 46,2832,2856
+python/sglang/srt/speculative/dspark_components/ling_verify_topk.py
+  s_d760b2996987f3::t_fee1e9178d65ee 1-99
+python/sglang/kernels/ops/communication/ling_prefill_norm.py
+  s_d760b2996987f3::t_90128d6e278945 12
+  s_d760b2996987f3::t_1c44f45e984351 1-11,13-39
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_d760b2996987f3::t_c0b10120bb621e 1-150
+python/sglang/srt/models/kimi_linear.py
+  s_d760b2996987f3::t_4547efd45f2c00 519-522
+  s_d760b2996987f3::t_7538ff9d255c1d 517-518,523
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d760b2996987f3::t_857b9af0480276 9,24-26
+  s_d760b2996987f3::t_64e0af6c1c4b06 12,215-220
+  s_d760b2996987f3::t_765e7c7f305d3e 214,221-226,229-232,235,237-240,242-245,249-250,252,256,261
+"python/sglang/srt/layers/moe/moe_runner/triton_utils/configs/triton_3_7_1/E=512,N=160,device_name=NVIDIA_H20-3e,dtype=fp8_w8a8,block_shape=[128, 128]_down.json"
+  s_d760b2996987f3::t_cff7725d37331a 1-138
+test/registered/unit/layer_boundary/test_aux_capture_deferred_allreduce.py
+  s_d760b2996987f3::t_3b5bd1c8b12660 70,174-175
+python/sglang/kernels/ops/layernorm/fused_kda_output_quant.py
+  s_d760b2996987f3::t_f71959f49cc8a4 20-21,63,111-113,116-117
+  s_d760b2996987f3::t_2d1599ca33964f 77-78,82,101-110,114
+  s_d760b2996987f3::t_5f3682318dda31 124-125
+  s_d760b2996987f3::t_02a5fd8b0df190 115
+python/sglang/srt/layers/ling_draft_prefill.py
+  s_d760b2996987f3::t_907581114dae1b 1-83
+python/sglang/srt/layers/ling_prefill_norm.py
+  s_d760b2996987f3::t_3acfd0c45911f8 33-48,52-54
+  s_d760b2996987f3::t_90128d6e278945 74-76,79-85,102-104
+  s_d760b2996987f3::t_b5d868c8549dff 1-32,49-51,55-73,77-78,86-101,105-119
+python/sglang/kernels/jit/csrc/communication/ling_prefill_norm.cuh
+  s_d760b2996987f3::t_e846e4ffc466ff 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8c2a8a176adfe7828398260a1621c1a8d29c5fef",
+  "prompts": {},
+  "sessions": {
+    "s_d760b2996987f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a212-add4-7920-b15d-da3c595a48df",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c44f45e984351": 20,
+    "t_2562fc09b18709": 25,
+    "t_26c3de3178ae19": 25,
+    "t_2d1599ca33964f": 20,
+    "t_2dd4a47c6bc0fb": 23,
+    "t_3a5438bd536ecf": 20,
+    "t_3acfd0c45911f8": 20,
+    "t_3b5bd1c8b12660": 20,
+    "t_3f4efbc2e091e9": 20,
+    "t_4094e907c59a7b": 20,
+    "t_4d477e4944535a": 20,
+    "t_571d8981803300": 20,
+    "t_593b0a815a48a7": 20,
+    "t_5f3682318dda31": 20,
+    "t_6453145d80abd6": 20,
+    "t_64e0af6c1c4b06": 20,
+    "t_765e7c7f305d3e": 20,
+    "t_7e8e145ec1df6e": 20,
+    "t_81333f8cd40f48": 20,
+    "t_857b9af0480276": 20,
+    "t_87f87710bb6c2d": 20,
+    "t_8f98b76e16b87e": 20,
+    "t_907581114dae1b": 20,
+    "t_ab268a55a635e1": 11,
+    "t_b5d868c8549dff": 20,
+    "t_d6e0904939898a": 20,
+    "t_dcc91ac763224f": 20,
+    "t_df53e3e215984e": 23,
+    "t_dfe7dbd242bcf2": 24,
+    "t_e3198133e76dcb": 20,
+    "t_e846e4ffc466ff": 20,
+    "t_ebd9a21296e62a": 20,
+    "t_f0f502e4e4ab7d": 20,
+    "t_f71959f49cc8a4": 20,
+    "t_f7301c8ba31f7a": 20,
+    "t_fbb47d2c9227d9": 13,
+    "t_fee1e9178d65ee": 20
+  }
+}
