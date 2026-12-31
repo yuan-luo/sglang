@@ -100,6 +100,7 @@ test/registered/unit/layer_boundary/test_aux_capture_deferred_allreduce.py
     "t_3b5bd1c8b12660": 20,
     "t_3f4efbc2e091e9": 20,
     "t_4094e907c59a7b": 20,
+    "t_421755a10564c9": 30,
     "t_4d477e4944535a": 20,
     "t_571d8981803300": 20,
     "t_593b0a815a48a7": 20,
