@@ -1,0 +1,46 @@
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d760b2996987f3::t_082e22ca1fdfb9 6,18,24,41,69-91,285,308
+test/registered/kernels/ops/attention/test_topk_v2.py
+  s_d760b2996987f3::t_6e6fdc2d862db9 1057-1060
+  s_d760b2996987f3::t_591dbc9981c497 43,1050,1056,1061-1067
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_d760b2996987f3::t_6e6fdc2d862db9 1814-1818
+  s_d760b2996987f3::t_3efcec1b6588c1 1639-1692,1813,1819
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_d760b2996987f3::t_9f46fba3530767 13,2120
+python/sglang/srt/layers/communication/ling_prefill_norm.py
+  s_d760b2996987f3::t_82f3e6a6a4126d 11,46
+python/sglang/srt/speculative/dflash_utils.py
+  s_d760b2996987f3::t_61f3073bbd53ab 1310
+python/sglang/kernels/jit/include/sgl_kernel/deepseek_v4/topk_impl.cuh
+  s_d760b2996987f3::t_fc7fb54bd07255 514,516-518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d0395787a040a1231282c73419a611eb204bcbdc",
+  "prompts": {},
+  "sessions": {
+    "s_d760b2996987f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a212-add4-7920-b15d-da3c595a48df",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_082e22ca1fdfb9": 34,
+    "t_2731e0a847c5af": 34,
+    "t_3efcec1b6588c1": 34,
+    "t_591dbc9981c497": 34,
+    "t_61f3073bbd53ab": 34,
+    "t_70885aa204d3f2": 34,
+    "t_82f3e6a6a4126d": 34,
+    "t_99de40c5309cb8": 34,
+    "t_9f46fba3530767": 34,
+    "t_d95956d64caec2": 34,
+    "t_fc7fb54bd07255": 34
+  }
+}
