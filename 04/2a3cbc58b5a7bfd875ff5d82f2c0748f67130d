@@ -1,0 +1,54 @@
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_d760b2996987f3::t_149b63490a7170 2077
+python/sglang/srt/layers/communication/shard_q_exchange.py
+  s_d760b2996987f3::t_8547a8a8325260 62-74
+  s_d760b2996987f3::t_36c125d878815b 44-49
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d760b2996987f3::t_b9c1c3e0f6b1ee 238,251,288,292-296,300,305
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d760b2996987f3::t_b9c1c3e0f6b1ee 112
+python/sglang/srt/models/kimi_linear.py
+  s_d760b2996987f3::t_36c125d878815b 517-518,523
+  s_d760b2996987f3::t_149b63490a7170 251,516,519-520,524,527
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d760b2996987f3::t_8547a8a8325260 2332,2382
+  s_d760b2996987f3::t_3b199ba178918b 137,1183-1184,2328,2494,2500-2505
+  s_d760b2996987f3::t_6a50fc8999fdd1 1764-1768
+python/sglang/srt/speculative/dspark_components/dspark_verify.py
+  s_d760b2996987f3::t_149b63490a7170 1661
+python/sglang/srt/models/ling_v3_dspark.py
+  s_d760b2996987f3::t_9a61645633376f 109,140-172,177,180-181,185,194-195,200-201
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_d760b2996987f3::t_b9c1c3e0f6b1ee 64-66
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py
+  s_d760b2996987f3::t_eb1ba0e63cb127 352-353,356-361
+  s_d760b2996987f3::t_39258aee820ac5 354-355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "042a3cbc58b5a7bfd875ff5d82f2c0748f67130d",
+  "prompts": {},
+  "sessions": {
+    "s_d760b2996987f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a212-add4-7920-b15d-da3c595a48df",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_149b63490a7170": 36,
+    "t_36c125d878815b": 36,
+    "t_39258aee820ac5": 37,
+    "t_3b199ba178918b": 36,
+    "t_6a50fc8999fdd1": 36,
+    "t_8547a8a8325260": 37,
+    "t_9a61645633376f": 36,
+    "t_b9c1c3e0f6b1ee": 36,
+    "t_eb1ba0e63cb127": 37,
+    "t_f39da4475e3e30": 34
+  }
+}
