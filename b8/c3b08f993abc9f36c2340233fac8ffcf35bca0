@@ -1,0 +1,135 @@
+python/sglang/srt/models/ling_v3_dspark.py
+  s_d760b2996987f3::t_18205d16ac94a1 12,139-197,226-230
+python/sglang/kernels/jit/csrc/distributed/fused_all_reduce/pull/residual_rms_norm.cuh
+  s_d760b2996987f3::t_00269851bfdb17 1-44
+python/sglang/srt/environ.py
+  s_d760b2996987f3::t_dec07be5d26bda 1844
+python/sglang/kernels/jit/csrc/deepseek_v4/topk_v2.cuh
+  s_d760b2996987f3::t_32b1e14d76f4ec 415-433,436-463,465,488-493,498,504,1988-1989
+  s_d760b2996987f3::t_ff86c3541a6687 434-435,2049-2050
+python/sglang/srt/layers/quantization/fp8_utils.py
+  s_d760b2996987f3::t_cfaa82a225b42d 46-50,2319,2389,2885-2887,2911-2913
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_d760b2996987f3::t_d22d1ad29ae85b 147,154,164
+python/sglang/srt/layers/attention/ling/csa_attention.py
+  s_d760b2996987f3::t_9e885348448a52 21,27,36,82
+python/sglang/srt/layers/moe/ling_verify_router.py
+  s_d760b2996987f3::t_bc6e3fae815399 17,32,34,48-50,66,69,104,107-109
+  s_d760b2996987f3::t_6991dcc8e94225 13-15
+python/sglang/srt/layers/attention/ling/csa_prefill_cp.py
+  s_d760b2996987f3::t_d845898aaf988f 9,21,50-53,55,89-90,93,95-97
+python/sglang/kernels/ops/communication/fused_all_reduce/pull.py
+  s_d760b2996987f3::t_93e518c99d5fe2 9,12,38,82-101
+  s_d760b2996987f3::t_68098ee0c49af0 102-103
+python/sglang/kernels/ops/speculative/dspark/dspark_accept.py
+  s_d760b2996987f3::t_cff58b81fd83d3 309
+  s_d760b2996987f3::t_0b5b02c9c452df 220,317,400-403
+python/sglang/kernels/ops/attention/dsv4/topk.py
+  s_d760b2996987f3::t_3955f249b5295e 444,448-449,464
+python/sglang/srt/models/kimi_linear.py
+  s_d760b2996987f3::t_0f057148f19c72 515-516
+  s_d760b2996987f3::t_1c40f8bcd60add 19
+python/sglang/kernels/ops/attention/ling/csa_verify_commit.py
+  s_d760b2996987f3::t_18245dd81f0bcd 1,20,73,76-78,93,170,187,203,210
+python/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py
+  s_d760b2996987f3::t_ad13a9a2598a02 323-324,337-351,353-356,598,600
+python/sglang/kernels/ops/communication/shard_q_push.py
+  s_d760b2996987f3::t_e090f2ff463189 38,73
+  s_d760b2996987f3::t_f60d083355450e 9-10,28-29,36-37,39-49,60-61,70-72,74-75,77,88,93,103-107,118-119,125-129,139-140,143-150,152
+  s_d760b2996987f3::t_05306c6220cb78 130
+  s_d760b2996987f3::t_4a91c8ecfdcccb 151
+python/sglang/srt/speculative/dflash_utils.py
+  s_d760b2996987f3::t_ee93a21afa9022 1308-1352,1362,1393-1407
+python/sglang/srt/models/bailing_moe_v3.py
+  s_d760b2996987f3::t_0254451aea0790 73-74,1202-1213,2329-2330,2332-2404,2409,2422-2423,2450-2458,2460
+  s_d760b2996987f3::t_8f18dde97df9aa 2325-2328
+  s_d760b2996987f3::t_5d26f3ef13dc2f 72,75-76
+python/sglang/kernels/jit/include/sgl_kernel/deepseek_v4/topk_impl.cuh
+  s_d760b2996987f3::t_85d099793e0aa2 514-515,517-520,523-534
+  s_d760b2996987f3::t_edfd06dc00adcc 521-522
+python/sglang/kernels/ops/communication/__init__.py
+  s_d760b2996987f3::t_93e518c99d5fe2 52
+python/sglang/kernels/ops/attention/ling/csa_verify_prepare.py
+  s_d760b2996987f3::t_3e7bcae20c4bb7 8-17,258-270
+python/sglang/srt/layers/attention/ling/csa_pending.py
+  s_d760b2996987f3::t_5876935ba79c37 26,28
+python/sglang/kernels/ops/gemm/router_gate_matvec.py
+  s_d760b2996987f3::t_abd5b27d93ef5e 120
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d760b2996987f3::t_6205113cb4c839 23-24
+python/sglang/kernels/jit/include/sgl_kernel/distributed/pull/epilogue/common.cuh
+  s_d760b2996987f3::t_7e9574520753c2 12-13,16-17,19,47
+  s_d760b2996987f3::t_2d29c43bd57b84 48-50
+python/sglang/srt/distributed/device_communicators/symm_workspace.py
+  s_d760b2996987f3::t_4270fcd0dd350f 439,442,454
+python/sglang/srt/layers/communication/shard_q_exchange.py
+  s_d760b2996987f3::t_0815de3e62faf2 12,24-25,34-49,51-70,87-92,111,120-122,131-135,137
+  s_d760b2996987f3::t_bff6da1150519a 50,93,136
+python/sglang/srt/layers/communication/ling_prefill_norm.py
+  s_d760b2996987f3::t_ee1830bbccc9c3 4-7,11-18,20,22-23,25-26,28-30,36-51,54-66,68-69,74,82,88-97,101,103-104
+python/sglang/kernels/jit/include/sgl_kernel/distributed/pull/epilogue/residual_rms_norm.cuh
+  s_d760b2996987f3::t_00269851bfdb17 1,3,5-6,8,10,12-18,20-31,33-34,36-42,44-45,47-48,50-56,58,61-68,70,72-74,76,79-82,84,88-91,93
+python/sglang/kernels/jit/include/sgl_kernel/distributed/pull/row_sum.cuh
+  s_d760b2996987f3::t_0ad1f2e927d24c 25,32
+python/sglang/kernels/jit/include/sgl_kernel/distributed/pull/kernel.cuh
+  s_d760b2996987f3::t_0ad1f2e927d24c 34,37-41
+python/sglang/kernels/ops/attention/ling/csa_topk.py
+  s_d760b2996987f3::t_90a82726f15d39 5,29,34-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b8c3b08f993abc9f36c2340233fac8ffcf35bca0",
+  "prompts": {},
+  "sessions": {
+    "s_d760b2996987f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a212-add4-7920-b15d-da3c595a48df",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0254451aea0790": 32,
+    "t_0815de3e62faf2": 32,
+    "t_09d84f1a72a75b": 32,
+    "t_0b5b02c9c452df": 32,
+    "t_0f057148f19c72": 32,
+    "t_18205d16ac94a1": 32,
+    "t_18245dd81f0bcd": 32,
+    "t_220cbede36a072": 32,
+    "t_32b1e14d76f4ec": 32,
+    "t_3955f249b5295e": 32,
+    "t_3e7bcae20c4bb7": 32,
+    "t_4270fcd0dd350f": 32,
+    "t_4ae3f518924e63": 32,
+    "t_5876935ba79c37": 32,
+    "t_6205113cb4c839": 32,
+    "t_7e9574520753c2": 32,
+    "t_85d099793e0aa2": 32,
+    "t_8f18dde97df9aa": 32,
+    "t_90a82726f15d39": 32,
+    "t_975ca533522b16": 32,
+    "t_9e885348448a52": 32,
+    "t_a3af9626e4f0f5": 5,
+    "t_abd5b27d93ef5e": 32,
+    "t_ad13a9a2598a02": 32,
+    "t_bc6e3fae815399": 32,
+    "t_c4933d7229da04": 32,
+    "t_c530c2bb7ffcb7": 32,
+    "t_cfaa82a225b42d": 32,
+    "t_cff58b81fd83d3": 32,
+    "t_d22d1ad29ae85b": 32,
+    "t_d845898aaf988f": 32,
+    "t_dec07be5d26bda": 32,
+    "t_e090f2ff463189": 32,
+    "t_e47cef7a0e0121": 32,
+    "t_ed6a93552c4132": 32,
+    "t_edfd06dc00adcc": 32,
+    "t_ee93a21afa9022": 32,
+    "t_f60d083355450e": 32,
+    "t_ff86c3541a6687": 32
+  }
+}
