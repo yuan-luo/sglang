@@ -1,0 +1,55 @@
+python/sglang/srt/layers/attention/ling/csa_ops.py
+  s_d760b2996987f3::t_80d6815df2dc09 151
+python/sglang/kernels/ops/attention/__init__.py
+  s_d760b2996987f3::t_0f20661615d149 675-680
+test/registered/kernels/ops/attention/test_topk_v2.py
+  s_d760b2996987f3::t_09c275ea61e9a4 1039-1066,1068-1073
+  s_d760b2996987f3::t_bee0a6d3f2abb9 1067
+python/sglang/kernels/ops/attention/ling/csa_topk.py
+  s_d760b2996987f3::t_80d6815df2dc09 29,36
+  s_d760b2996987f3::t_0f20661615d149 1-28,30-33,35,37-47
+  s_d760b2996987f3::t_45dacc2b2e0d63 34
+test/registered/unit/kernels/test_kernels_namespace.py
+  s_d760b2996987f3::t_45dacc2b2e0d63 185
+python/sglang/kernels/ops/attention/ling/csa_verify_commit.py
+  s_d760b2996987f3::t_80d6815df2dc09 7,52-53,182,276
+  s_d760b2996987f3::t_347a4202f881da 1,29-30,77,86,91,112-113,128-129,135-136,225-226,249-250
+  s_d760b2996987f3::t_4163e638476f57 8
+python/sglang/kernels/jit/csrc/attention/ling_csa_topk.cuh
+  s_d760b2996987f3::t_80d6815df2dc09 574,587,594,597,634-635,637-638,655-657
+  s_d760b2996987f3::t_337d1ea0adcbc2 64-65,209,460,619-624,636,649-654
+  s_d760b2996987f3::t_b847799a82e479 8-54,59,80,87,106-191,193,204,237-267,283-314,320-321,330,334,336,355,357,363,380-394,396,452,454-456,458,476,478-505,511,528-573,575,578-586,588-593,595-596,598-616,625-633,639-648,658-659
+  s_d760b2996987f3::t_735eea5a4d7ea1 195-203,280,340,356,375,403-418,523
+  s_d760b2996987f3::t_297e243afadece 1-7,55-58,60-63,66-79,81-86,88-105,192,194,205-208,210-236,268-279,281-282,315-319,322-329,331-333,335,337-339,341-354,358-362,364-374,376-379,395,397-402,419-451,453,457,459,461-475,477,506-510,512-522,524-527,576-577,617-618,660-663
+python/sglang/srt/layers/attention/ling/csa_indexer.py
+  s_d760b2996987f3::t_7e37e9810bc460 7,210,238,261
+python/sglang/kernels/ops/attention/ling/csa_verify_prepare.py
+  s_d760b2996987f3::t_80d6815df2dc09 8-13
+  s_d760b2996987f3::t_347a4202f881da 105-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "317168a0e1a4508f35fcb68288615a17854cf0bb",
+  "prompts": {},
+  "sessions": {
+    "s_d760b2996987f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a212-add4-7920-b15d-da3c595a48df",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "luoyuan.luo <luoyuan.luo@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09c275ea61e9a4": 8,
+    "t_0f20661615d149": 7,
+    "t_45dacc2b2e0d63": 7,
+    "t_735eea5a4d7ea1": 7,
+    "t_7e37e9810bc460": 7,
+    "t_80d6815df2dc09": 8,
+    "t_b847799a82e479": 7,
+    "t_d59e635e9d8414": 8
+  }
+}
